@@ -1,1 +1,75 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4.13 - CSS Paragraphs</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8fafc;
+            padding: 30px;
+            max-width: 650px;
+            margin: 0 auto;
+            color: #334155;
+        }
 
+        /* 1. Text Shadow cho tiêu đề */
+        h2 {
+            color: #0b74e5;
+            text-shadow: 2px 2px 4px rgba(11, 116, 229, 0.2);
+            border-bottom: 2px solid #0b74e5;
+            padding-bottom: 8px;
+        }
+
+        .box {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+
+        /* 2. Định dạng đoạn văn bản với line-height và text-indent */
+        .paragraph-formatted {
+            line-height: 1.8; /* Khoảng cách dòng thoáng */
+            text-indent: 30px; /* Lùi đầu dòng 30px */
+            text-align: justify; /* Căn đều 2 bên */
+            color: #1e293b;
+            font-size: 15px;
+        }
+
+        /* 3. Text Transform & Letter Spacing */
+        .text-transform-demo {
+            text-transform: uppercase; /* In hoa toàn bộ */
+            letter-spacing: 2px; /* Dãn khoảng cách chữ 2px */
+            font-weight: bold;
+            color: #d9381e;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .text-capitalize {
+            text-transform: capitalize; /* Viết hoa chữ cái đầu mỗi từ */
+            color: #16a34a;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Exercise 4.13: CSS Paragraphs Formatting</h2>
+
+    <div class="box">
+        <p class="text-transform-demo">Phát triển ứng dụng thương mại điện tử</p>
+        <p class="text-capitalize">bài tập thực hành định dạng đoạn văn bản nâng cao</p>
+        
+        <hr style="border: 0; border-top: 1px dashed #cbd5e1; margin: 15px 0;">
+
+        <p class="paragraph-formatted">
+            Đoạn văn này được áp dụng thuộc tính <code>text-indent: 30px</code> để lùi đầu dòng chuẩn văn bản và <code>line-height: 1.8</code> giúp khoảng cách giữa các dòng thoáng đãng, dễ đọc hơn trên màn hình thiết bị di động cũng như máy tính.
+        </p>
+    </div>
+
+</body>
+</html>
