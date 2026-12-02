@@ -1,1 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4.7 - Contextual Selectors</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f8fafc;
+            padding: 30px;
+            max-width: 650px;
+            margin: 0 auto;
+            color: #334155;
+        }
 
+        h2 {
+            color: #0b74e5;
+            border-bottom: 2px solid #0b74e5;
+            padding-bottom: 8px;
+        }
+
+        .box {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+
+        /* 1. Adjacent Sibling (h3 + p): Áp dụng cho đoạn văn NẰM NGAY SAU h3 */
+        h3 + p {
+            background-color: #fef08a;
+            color: #854d0e;
+            padding: 10px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        /* 2. Descendant Selector (.box p): Áp dụng cho mọi thẻ p nằm trong .box */
+        .box p {
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* 3. Direct Child Selector (.parent-list > li): Chỉ áp dụng cho li con TRỰC TIẾP */
+        .parent-list > li {
+            color: #0b74e5;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Exercise 4.7: Contextual Selectors</h2>
+
+    <div class="box">
+        <h3>Tiêu đề tính năng (h3)</h3>
+        <p>Đoạn văn này đứng ngay sau h3 nên được tô nền vàng (h3 + p).</p>
+        <p>Đoạn văn thứ 2 là đoạn văn bình thường nằm bên trong .box (.box p).</p>
+    </div>
+
+    <div class="box">
+        <h3>Minh họa bộ chọn con trực tiếp (ul > li)</h3>
+        <ul class="parent-list">
+            <li>Mục con trực tiếp 1 (Chữ màu xanh chữ đậm)</li>
+            <li>Mục con trực tiếp 2 (Chữ màu xanh chữ đậm)
+                <ul style="font-weight: normal; color: #64748b; margin-top: 5px;">
+                    <li>Mục cháu bên trong (Khống bị tác động bởi >)</li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+</body>
+</html>
