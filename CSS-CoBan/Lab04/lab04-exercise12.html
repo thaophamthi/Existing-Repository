@@ -1,1 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4.12 - CSS Fonts & Web Fonts</title>
+    <!-- Nhúng Google Font (Roboto & Montserrat) từ thư viện bên ngoài -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            /* Sử dụng Font chữ hệ thống Sans-serif */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8fafc;
+            padding: 30px;
+            max-width: 650px;
+            margin: 0 auto;
+            color: #334155;
+        }
 
+        h2 {
+            font-family: 'Montserrat', sans-serif; /* Google Font cho tiêu đề */
+            color: #0b74e5;
+            border-bottom: 2px solid #0b74e5;
+            padding-bottom: 8px;
+        }
+
+        .box {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+
+        /* Khai báo Google Font Roboto */
+        .google-font-text {
+            font-family: 'Roboto', sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #1e293b;
+        }
+
+        /* Các kiểu biến tấu Font chữ (Style, Weight, Variant) */
+        .font-italic {
+            font-style: italic;
+            color: #475569;
+        }
+
+        .font-bold-custom {
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .font-uppercase {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            color: #d9381e;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Exercise 4.12: CSS Fonts & Google Fonts</h2>
+
+    <div class="box">
+        <p class="font-uppercase">Định dạng tiêu đề với Montserrat Web Font</p>
+        <p class="google-font-text">
+            Đoạn văn này sử dụng phông chữ <strong>Roboto</strong> được nhúng trực tiếp từ Google Fonts. Phông chữ chuẩn giúp giao diện hiển thị đồng nhất trên mọi hệ điều hành.
+        </p>
+        <p class="google-font-text font-italic">
+            * Dòng chữ này được áp dụng thuộc tính font-style: italic (chữ nghiêng).
+        </p>
+    </div>
+
+</body>
+</html>
