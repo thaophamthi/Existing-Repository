@@ -1,1 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4.10 - Background Style & Sprites</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f8fafc;
+            padding: 30px;
+            max-width: 650px;
+            margin: 0 auto;
+            color: #334155;
+        }
 
+        h2 {
+            color: #0b74e5;
+            border-bottom: 2px solid #0b74e5;
+            padding-bottom: 8px;
+        }
+
+        /* 1. Background Gradient (Màu nền chuyển sắc) */
+        .gradient-box {
+            background: linear-gradient(135deg, #0b74e5, #10b981);
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .gradient-box h3 {
+            margin-top: 0;
+        }
+
+        /* 2. Background Pattern & Positioning (Họa tiết & Vị trí ảnh nền) */
+        .bg-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            padding: 25px;
+            border-radius: 8px;
+            background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+            background-size: 16px 16px; /* Họa tiết chấm bi chìm */
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        /* 3. Mô phỏng Icon Background / Sprite */
+        .badge-icon {
+            display: inline-block;
+            padding: 8px 16px 8px 36px;
+            background-color: #e0f2fe;
+            color: #0369a1;
+            font-weight: bold;
+            border-radius: 20px;
+            /* Chèn icon ngôi sao làm background-image căn giữa bên trái */
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="%230369a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>');
+            background-repeat: no-repeat;
+            background-position: 12px center;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Exercise 4.10: Background Style & Sprites</h2>
+
+    <!-- Khung Màu chuyển sắc -->
+    <div class="gradient-box">
+        <h3>1. Màu nền Chuyển sắc (Linear Gradient)</h3>
+        <p>Sử dụng <code>linear-gradient(...)</code> để tạo màu nền nổi bật cho Banner thương mại điện tử.</p>
+    </div>
+
+    <!-- Khung Họa tiết & Background Icon -->
+    <div class="bg-card">
+        <h3>2. Background Pattern & Icon Background</h3>
+        <p>Khung này áp dụng họa tiết chấm chìm nhỏ <code>background-size: 16px 16px</code> làm nổi bật bố cục.</p>
+        <div style="margin-top: 15px;">
+            <span class="badge-icon">Sản phẩm bán chạy</span>
+        </div>
+    </div>
+
+</body>
+</html>
