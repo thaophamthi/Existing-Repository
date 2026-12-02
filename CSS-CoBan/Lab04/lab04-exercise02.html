@@ -1,1 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4.2 - Embedded Style Sheets</title>
+    <!-- Khai báo Embedded CSS trong thẻ style -->
+    <style>
+        body {
+            background-color: #f4f6f8;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 30px;
+        }
 
+        .header-title {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-left: 5px solid #27ae60;
+            padding: 20px;
+            border-radius: 6px;
+            max-width: 700px;
+            margin: 0 auto;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+
+        .card h3 {
+            color: #27ae60;
+            margin-top: 0;
+        }
+
+        .card p {
+            color: #555555;
+            font-size: 15px;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="header-title">Exercise 4.2: Embedded Style Sheets</h1>
+
+    <div class="card">
+        <h3>Ưu điểm của Embedded CSS</h3>
+        <p>
+            Embedded Style Sheet cho phép gom toàn bộ mã CSS vào thẻ <code>&lt;style&gt;</code> ở phần header của trang. 
+            Cách này giúp mã nguồn HTML gọn gàng hơn Inline Style và quản lý kiểu dáng của riêng trang hiện tại rất hiệu quả.
+        </p>
+    </div>
+
+</body>
+</html>
