@@ -1,1 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4.9 - Borders, Margins, and Padding</title>
+    <style>
+        /* CSS Reset cơ bản & box-sizing */
+        * {
+            box-sizing: border-box;
+        }
 
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f8fafc;
+            padding: 30px;
+            max-width: 650px;
+            margin: 0 auto;
+            color: #334155;
+        }
+
+        h2 {
+            color: #0b74e5;
+            border-bottom: 2px solid #0b74e5;
+            padding-bottom: 8px;
+        }
+
+        /* Khung 1: Minh họa Box Model tiêu chuẩn */
+        .box-demo {
+            background-color: #ffffff;
+            width: 100%;
+            
+            /* Border: Viền dày 3px, nét liền, màu xanh */
+            border: 3px solid #0b74e5;
+            
+            /* Padding: Khoảng cách bên trong từ chữ đến viền */
+            padding: 25px;
+            
+            /* Margin: Khoảng cách đẩy khung phía dưới ra 20px */
+            margin-bottom: 20px;
+            
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        /* Khung 2: Tinh chỉnh chi tiết từng cạnh (Top, Right, Bottom, Left) */
+        .box-custom {
+            background-color: #f0fdf4;
+            
+            /* Viền chỉ nằm bên trái */
+            border-left: 6px solid #16a34a;
+            border-top: 1px dashed #bbf7d0;
+            border-right: 1px dashed #bbf7d0;
+            border-bottom: 1px dashed #bbf7d0;
+            
+            /* Padding riêng biệt từng chiều: Top Right Bottom Left */
+            padding: 15px 20px 15px 25px;
+            
+            /* Margin lề trên 20px */
+            margin-top: 20px;
+            border-radius: 6px;
+        }
+
+        .highlight-text {
+            background-color: #e0e7ff;
+            color: #3730a3;
+            padding: 4px 8px;
+            border-radius: 4px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Exercise 4.9: CSS Box Model (Margin, Border, Padding)</h2>
+
+    <div class="box-demo">
+        <h3>1. Khung Box Model tiêu chuẩn</h3>
+        <p>
+            Khung này có <span class="highlight-text">Padding: 25px</span> (khoảng cách chữ cách viền 25px) 
+            và <span class="highlight-text">Border: 3px solid #0b74e5</span>.
+        </p>
+    </div>
+
+    <div class="box-custom">
+        <h3 style="color: #16a34a; margin-top: 0;">2. Khung tùy chỉnh Border & Padding theo chiều</h3>
+        <p>
+            Khung này có <strong>Border-left 6px màu xanh lá</strong> và <strong>Margin-top 20px</strong> giúp cách biệt rõ ràng với khung phía trên.
+        </p>
+    </div>
+
+</body>
+</html>
