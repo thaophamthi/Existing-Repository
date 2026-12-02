@@ -1,1 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4.4 - Basic Selectors</title>
+    <style>
+        /* 1. Element Selector (Bộ chọn thẻ): Định dạng cho tất cả thẻ h1 */
+        h1 {
+            color: #1e293b;
+            text-align: center;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            border-bottom: 2px solid #cbd5e1;
+            padding-bottom: 10px;
+        }
 
+        /* Định dạng chung cho thẻ p */
+        p {
+            font-family: Arial, sans-serif;
+            color: #475569;
+            line-height: 1.6;
+        }
+
+        /* 2. Class Selector (Bộ chọn lớp): Áp dụng cho các phần tử có class="highlight" */
+        .highlight {
+            background-color: #fef08a;
+            color: #854d0e;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        /* Class Selector cho khung nội dung */
+        .card-box {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        /* 3. ID Selector (Bộ chọn ID): Định dạng cho phần tử DUY NHẤT có id="main-feature" */
+        #main-feature {
+            background-color: #f0f9ff;
+            border-left: 5px solid #0284c7;
+        }
+
+        #main-feature h3 {
+            color: #0369a1;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body style="background-color: #f8fafc; padding: 30px; max-width: 700px; margin: 0 auto;">
+
+    <h1>Exercise 4.4: Selectors (Element, Class, ID)</h1>
+
+    <!-- Sử dụng Class Selector card-box -->
+    <div class="card-box">
+        <h3>Ví dụ Class Selector</h3>
+        <p>Đoạn văn này chứa một cụm từ được làm nổi bật bằng <span class="highlight">Class Selector (.highlight)</span>.</p>
+    </div>
+
+    <!-- Sử dụng kết hợp Class Selector và ID Selector -->
+    <div class="card-box" id="main-feature">
+        <h3>Ví dụ ID Selector (#main-feature)</h3>
+        <p>Khung này có viền màu xanh lá/xanh dương bên trái nhờ bộ chọn duy nhất ID Selector.</p>
+    </div>
+
+</body>
+</html>
