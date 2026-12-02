@@ -1,1 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4.8 - CSS Cascade & Specificity</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f8fafc;
+            padding: 30px;
+            max-width: 650px;
+            margin: 0 auto;
+            color: #334155;
+        }
 
+        h2 {
+            color: #0b74e5;
+            border-bottom: 2px solid #0b74e5;
+            padding-bottom: 8px;
+        }
+
+        /* 1. Element Selector (1 điểm) - Quy định màu đen */
+        p {
+            color: black;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        /* 2. Class Selector (10 điểm) - Thắng Element Selector, quy định màu xanh dương */
+        .text-blue {
+            color: #0284c7;
+            font-weight: 600;
+        }
+
+        /* 3. ID Selector (100 điểm) - Thắng Class Selector, quy định màu đỏ */
+        #text-override {
+            color: #dc2626;
+            font-weight: bold;
+        }
+
+        .box {
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Exercise 4.8: CSS Cascade & Specificity</h2>
+
+    <div class="box">
+        <h3>Minh họa độ ưu tiên (Specificity)</h3>
+        
+        <!-- Element Selector -->
+        <p>1. Đoạn văn này chỉ chịu tác động bởi Element Selector (p) ➔ Chữ màu đen.</p>
+        
+        <!-- Class Selector thắng Element Selector -->
+        <p class="text-blue">2. Đoạn văn này có class="text-blue" (10 điểm) ➔ Chữ màu xanh dương.</p>
+
+        <!-- ID Selector thắng Class Selector -->
+        <p class="text-blue" id="text-override">3. Đoạn văn này có cả class="text-blue" và id="text-override" (100 điểm) ➔ ID thắng, chữ màu đỏ.</p>
+
+        <!-- Inline Style (1000 điểm) thắng tất cả -->
+        <p class="text-blue" id="text-override" style="color: #16a34a;">
+            4. Đoạn văn này có Inline Style (style="color: #16a34a;") ➔ Inline Style có độ ưu tiên cao nhất, chữ màu xanh lá.
+        </p>
+    </div>
+
+</body>
+</html>
