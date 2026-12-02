@@ -1,1 +1,92 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4.11 - CSS Font Sizes</title>
+    <style>
+        /* Đặt kích thước font chữ gốc html = 16px */
+        html {
+            font-size: 16px;
+        }
 
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f8fafc;
+            padding: 30px;
+            max-width: 650px;
+            margin: 0 auto;
+            color: #334155;
+        }
+
+        h2 {
+            font-size: 1.75rem; /* 1.75 * 16px = 28px */
+            color: #0b74e5;
+            border-bottom: 2px solid #0b74e5;
+            padding-bottom: 8px;
+        }
+
+        .box {
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+
+        /* 1. Đơn vị Pixel (px) */
+        .size-px {
+            font-size: 18px;
+            color: #1e293b;
+        }
+
+        /* 2. Đơn vị Root EM (rem) */
+        .size-rem {
+            font-size: 1.25rem; /* 1.25 * 16px = 20px */
+            color: #0369a1;
+        }
+
+        /* 3. Đơn vị EM (em) */
+        .parent-em {
+            font-size: 20px; /* Cha = 20px */
+            background-color: #f1f5f9;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        .child-em {
+            font-size: 1.2em; /* Con = 1.2 * 20px = 24px */
+            color: #15803d;
+            font-weight: bold;
+        }
+
+        /* 4. Đơn vị Phần trăm (%) */
+        .size-percent {
+            font-size: 110%;
+            color: #b45309;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Exercise 4.11: CSS Font Sizes (px, rem, em, %)</h2>
+
+    <div class="box">
+        <h3>Các đơn vị đo phổ biến</h3>
+        <p class="size-px">1. <strong>Pixel (18px):</strong> Kích thước cố định không phụ thuộc phần tử cha.</p>
+        <p class="size-rem">2. <strong>REM (1.25rem):</strong> Tính theo thẻ html gốc (1.25 × 16px = 20px).</p>
+        <p class="size-percent">3. <strong>Phần trăm (110%):</strong> Kích thước bằng 110% phần tử mặc định.</p>
+    </div>
+
+    <div class="box">
+        <h3>Minh họa sự phụ thuộc của đơn vị EM</h3>
+        <div class="parent-em">
+            Khung cha có font-size: 20px.
+            <div class="child-em">
+                Khung con có font-size: 1.2em (Tương đương 24px vì lấy 1.2 × 20px).
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
