@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 8.1 - Enabling / Disabling JS</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; line-height: 1.6; }
+        .box { background: #eef2f7; padding: 15px; border-left: 5px solid #1b365d; margin-top: 15px; }
+    </style>
+</head>
+<body>
+    <h2>Exercise 8.1: Enabling / Disabling JavaScript & Language Foundations</h2>
+    <p>Trang này minh họa cách nhúng kịch bản JavaScript cơ bản vào thẻ <code>&lt;script&gt;</code>.</p>
+    
+    <noscript>
+        <div style="color: red; font-weight: bold;">
+            ⚠️ Trình duyệt của bạn đang TẮT JavaScript. Vui lòng bật lại để xem nội dung động!
+        </div>
+    </noscript>
+
+    <div class="box" id="outputBox">
+        Đang tải dữ liệu từ JavaScript...
+    </div>
+
+    <script>
+        console.log("Exercise 8.1: JavaScript đã được kích hoạt thành công!");
+        document.getElementById("outputBox").innerHTML = 
+            "<strong>✅ JavaScript đang HOẠT ĐỘNG bình thường trên trình duyệt của bạn!</strong>";
+    </script>
+</body>
+</html>
