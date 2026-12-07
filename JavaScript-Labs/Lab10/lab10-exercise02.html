@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 10.2 - jQuery Events & Traversal</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .card { border: 1px solid #ddd; padding: 15px; margin: 10px 0; border-radius: 5px; }
+        .highlight { background-color: #fff3cd; }
+    </style>
+</head>
+<body>
+    <h2>Exercise 10.2: jQuery Event Handling & DOM Traversal</h2>
+    
+    <div class="card">
+        <h3>Thẻ sản phẩm A</h3>
+        <p>Mô tả sản phẩm A...</p>
+        <button class="btn-highlight">Chọn thẻ này (Duyệt DOM .parent())</button>
+    </div>
+
+    <div class="card">
+        <h3>Thẻ sản phẩm B</h3>
+        <p>Mô tả sản phẩm B...</p>
+        <button class="btn-highlight">Chọn thẻ này (Duyệt DOM .parent())</button>
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            $(".btn-highlight").on("click", function() {
+                $(".card").removeClass("highlight");
+                $(this).parent(".card").addClass("highlight");
+            });
+        });
+    </script>
+</body>
+</html>
