@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 10.3 - jQuery Effects & Animations</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        #panel { padding: 20px; background: #2f5496; color: white; border-radius: 8px; display: none; margin-top: 10px; text-align: center; }
+        button { padding: 8px 15px; margin-right: 5px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h2>Exercise 10.3: jQuery Effects & Animations</h2>
+    
+    <button id="btnToggle">Slide Toggle (Ẩn/Hiện)</button>
+    <button id="btnAnimate">Phóng to (Animation)</button>
+
+    <div id="panel">
+        <h3>Khuyến mãi Giờ Vàng TMĐT!</h3>
+        <p>Giảm giá 50% toàn bộ phụ kiện công nghệ hôm nay.</p>
+    </div>
+
+    <script>
+        $(document).ready(function() {
+            $("#btnToggle").click(function() {
+                $("#panel").slideToggle("slow");
+            });
+
+            $("#btnAnimate").click(function() {
+                $("#panel").animate({
+                    fontSize: '1.4em',
+                    padding: '35px'
+                }, 500);
+            });
+        });
+    </script>
+</body>
+</html>
