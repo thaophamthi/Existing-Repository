@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 10.1 - jQuery Selectors</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .box { padding: 10px; margin: 5px 0; border: 1px solid #ccc; }
+    </style>
+</head>
+<body>
+    <h2>Exercise 10.1: jQuery Setup & Selectors</h2>
+    <div class="box item">Sản phẩm 1 (Class .item)</div>
+    <div class="box item">Sản phẩm 2 (Class .item)</div>
+    <div class="box" id="specialItem">Sản phẩm đặc biệt (ID #specialItem)</div>
+
+    <button id="btnSelect">Áp dụng kiểu định dạng bằng jQuery</button>
+
+    <script>
+        $(document).ready(function() {
+            $("#btnSelect").click(function() {
+                $(".item").css({"background-color": "#d4edda", "color": "#155724"});
+                $("#specialItem").css({"background-color": "#f8d7da", "color": "#721c24", "font-weight": "bold"});
+            });
+        });
+    </script>
+</body>
+</html>
