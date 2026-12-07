@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 9.1 - DOM Selection & Manipulation</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .highlight { color: #e74c3c; font-weight: bold; font-size: 1.2rem; }
+    </style>
+</head>
+<body>
+    <h2>Exercise 9.1: DOM Selection & Manipulation</h2>
+    <h3 id="mainTitle">Tiêu đề sản phẩm ban đầu</h3>
+    <p class="description">Mô tả sản phẩm chưa được cập nhật.</p>
+    
+    <button id="btnChange">Cập nhật nội dung qua DOM</button>
+
+    <script>
+        document.getElementById("btnChange").addEventListener("click", function() {
+            let titleNode = document.getElementById("mainTitle");
+            let descNode = document.querySelector(".description");
+
+            titleNode.textContent = "Laptop ASUS ROG Strix G16 (Đã cập nhật qua DOM)";
+            descNode.innerHTML = "<span class='highlight'>Giá khuyến mãi đặc biệt: 32.990.000 VNĐ</span>";
+        });
+    </script>
+</body>
+</html>
