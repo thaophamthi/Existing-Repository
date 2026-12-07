@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 9.2 - Dynamic Node Creation</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .product-item { background: #e8f4f8; margin: 8px 0; padding: 10px; border-radius: 4px; display: flex; justify-content: space-between; }
+        .btn-delete { background: #e74c3c; color: white; border: none; padding: 4px 8px; border-radius: 3px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h2>Exercise 9.2: Dynamic Node Creation & Style Modification</h2>
+    <input type="text" id="itemInput" placeholder="Nhập tên sản phẩm mới...">
+    <button onclick="addItem()">Thêm vào danh sách</button>
+
+    <div id="itemList" style="margin-top: 15px; max-width: 400px;"></div>
+
+    <script>
+        function addItem() {
+            let input = document.getElementById("itemInput");
+            let text = input.value.trim();
+            if (!text) return alert("Vui lòng nhập tên sản phẩm!");
+
+            let newItem = document.createElement("div");
+            newItem.className = "product-item";
+            newItem.innerHTML = `<span>${text}</span> <button class="btn-delete" onclick="this.parentElement.remove()">Xóa</button>`;
+
+            document.getElementById("itemList").appendChild(newItem);
+            input.value = "";
+        }
+    </script>
+</body>
+</html>
