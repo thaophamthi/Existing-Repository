@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 8.4 - Functions & Debugging</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        button { padding: 10px 15px; background: #2f5496; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        button:hover { background: #1b365d; }
+    </style>
+</head>
+<body>
+    <h2>Exercise 8.4: Functions & Browser Console Debugging</h2>
+    <p>Bấm nút bên dưới và mở <strong>F12 (Console)</strong> để kiểm tra kết quả gỡ lỗi:</p>
+    
+    <button onclick="calculateDiscount()">Tính giảm giá sản phẩm</button>
+    <div id="funcResult" style="margin-top: 15px; font-weight: bold; color: #1b365d;"></div>
+
+    <script>
+        // Arrow Function
+        const applyDiscount = (price, discountPercent) => price - (price * discountPercent / 100);
+
+        function calculateDiscount() {
+            let originalPrice = 1000000;
+            let discount = 15; // 15%
+            let finalPrice = applyDiscount(originalPrice, discount);
+
+            console.log("--- DEBUG CONSOLE ---");
+            console.log("Giá gốc:", originalPrice);
+            console.log("Phần trăm giảm:", discount + "%");
+            console.log("Giá sau giảm:", finalPrice);
+            console.warn("Lưu ý: Chương trình khuyến mãi áp dụng đến hết tháng.");
+
+            document.getElementById("funcResult").innerHTML = 
+                `Giá gốc: 1.000.000 VNĐ &rarr; Sau giảm 15%: <span style="color:red">${finalPrice.toLocaleString('vi-VN')} VNĐ</span>`;
+        }
+    </script>
+</body>
+</html>
