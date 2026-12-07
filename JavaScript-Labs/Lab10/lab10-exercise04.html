@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 10.4 - jQuery GET Request & jqXHR</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .data-box { background: #f8f9fa; padding: 15px; border-left: 4px solid #28a745; margin-top: 15px; }
+    </style>
+</head>
+<body>
+    <h2>Exercise 10.4: Asynchronous GET Requests & jqXHR</h2>
+    <p>Nhấp nút bên dưới để tải dữ liệu mẫu từ API qua jQuery <code>$.get()</code>:</p>
+
+    <button id="btnFetch">Tải dữ liệu API (AJAX)</button>
+
+    <div id="apiData" class="data-box" style="display: none;"></div>
+
+    <script>
+        $(document).ready(function() {
+            $("#btnFetch").click(function() {
+                $("#apiData").html("Đang truy vấn dữ liệu...").show();
+
+                $.get("https://jsonplaceholder.typicode.com/posts/1", function(data, status) {
+                    let content = `<h4>📌 Dữ liệu nhận được (Status: ${status}):</h4>`;
+                    content += `<p><strong>Tiêu đề:</strong> ${data.title}</p>`;
+                    content += `<p><strong>Nội dung:</strong> ${data.body}</p>`;
+                    $("#apiData").html(content);
+                }).fail(function(jqXHR) {
+                    $("#apiData").html(`<span style="color:red">Lỗi tải dữ liệu: ${jqXHR.statusText}</span>`);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
