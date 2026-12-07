@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercise 8.3 - Strings, Dates & Arrays</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        ul { background: #f0f4f8; padding: 20px 40px; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <h2>Exercise 8.3: Working with Strings, Dates & Arrays</h2>
+    <div id="result"></div>
+
+    <script>
+        // String
+        let str = "Phát triển ứng dụng Thương mại điện tử";
+        let strUpper = str.toUpperCase();
+        
+        // Date
+        let now = new Date();
+        let dateFormatted = now.toLocaleDateString('vi-VN') + " " + now.toLocaleTimeString('vi-VN');
+
+        // Array
+        let categories = ["Điện thoại", "Laptop", "Phụ kiện", "Đồng hồ thông minh"];
+        categories.push("Thiết bị Mạng");
+
+        let htmlContent = `<p><strong>Chuỗi in hoa:</strong> ${strUpper}</p>`;
+        htmlContent += `<p><strong>Thời gian hiện tại:</strong> ${dateFormatted}</p>`;
+        htmlContent += `<p><strong>Danh mục sản phẩm (Array):</strong></p><ul>`;
+        
+        categories.forEach(item => {
+            htmlContent += `<li>${item}</li>`;
+        });
+        htmlContent += `</ul>`;
+
+        document.getElementById("result").innerHTML = htmlContent;
+    </script>
+</body>
+</html>
